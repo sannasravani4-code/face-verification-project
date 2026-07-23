@@ -1,0 +1,8 @@
+Total pairs evaluated: 150
+Accuracy: 0.9600 (96.00%)
+Precision: 1.0000
+Recall: 0.9259
+F1 Score: 0.9615
+Confusion Matrix:
+[[69  0]
+ [ 6 75]]

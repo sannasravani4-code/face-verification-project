@@ -1,0 +1,6 @@
+venv/
+__pycache__/
+*.pyc
+data/temp_images/
+data/lfw_pairs.npy
+data/lfw_target.npy
